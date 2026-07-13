@@ -1,0 +1,13 @@
+{
+  "name": "telegram-qx999",
+  "version": "1.0.0",
+  "description": "Railway Telegram bot that sends Quotex-style auto signals every 5 minutes",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
